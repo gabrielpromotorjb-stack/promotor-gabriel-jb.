@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogue Online — Invista Online</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar" id="navbar">
+    <div class="container navbar-inner">
+        <a href="#" class="logo">
+            <svg class="logo-svg" width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#f5d96b"/>
+                        <stop offset="50%" stop-color="#e8c34a"/>
+                        <stop offset="100%" stop-color="#c9a535"/>
+                    </linearGradient>
+                </defs>
+                <circle cx="50" cy="50" r="38" stroke="url(#logoGrad)" stroke-width="5" fill="none"/>
+                <path d="M25 35 C35 25, 65 25, 75 35 C85 45, 85 55, 75 65 C65 75, 35 75, 25 65 C15 55, 15 45, 25 35Z" fill="url(#logoGrad)" opacity="0.15"/>
+                <line x1="22" y1="40" x2="78" y2="40" stroke="url(#logoGrad)" stroke-width="5" stroke-linecap="round"/>
+                <line x1="22" y1="52" x2="78" y2="52" stroke="url(#logoGrad)" stroke-width="5" stroke-linecap="round"/>
+                <line x1="28" y1="64" x2="72" y2="64" stroke="url(#logoGrad)" stroke-width="4" stroke-linecap="round"/>
+                <path d="M30 28 Q50 15, 70 28" stroke="url(#logoGrad)" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <path d="M30 72 Q50 85, 70 72" stroke="url(#logoGrad)" stroke-width="4" fill="none" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-text">JOGUE <span class="gold">ONLINE</span></span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#tradicional">Tradicional</a></li>
+            <li><a href="#top">Cotacao Top</a></li>
+            <li><a href="#top-plus">Top Plus</a></li>
+            <li><a href="#como-funciona">Como Funciona</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a href="https://wa.me/5511920294620" target="_blank" class="nav-whatsapp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+        </a>
+        <button class="mobile-menu-btn" id="menuBtn" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- ========== SOCIAL PROOF NOTIFICATION ========== -->
+<div class="social-proof" id="socialProof">
+    <div class="social-proof__avatar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+    </div>
+    <div class="social-proof__text">
+        <strong id="proofName">Carlos M.</strong> acabou de se cadastrar
+        <span id="proofTime">ha 2 minutos</span>
+    </div>
+</div>
+
+<!-- ========== HERO ========== -->
+<header class="hero" id="hero">
+    <canvas id="particles" class="hero-particles"></canvas>
+    <div class="hero-glow hero-glow--1"></div>
+    <div class="hero-glow hero-glow--2"></div>
+    <div class="container hero-content">
+        <div class="hero-chip">
+            <span class="hero-chip__pulse"></span>
+            PROMOCAO ATIVA
+        </div>
+        <h1 class="hero-title">
+            <span class="hero-title__line hero-title__line--1">Aposte com as</span>
+            <span class="hero-title__line hero-title__line--2 gold">melhores cotacoes</span>
+            <span class="hero-title__line hero-title__line--3">do mercado</span>
+        </h1>
+        <p class="hero-desc">Escolha sua plataforma favorita e comece a lucrar agora. Bonus exclusivos, saque imediato e atendimento humanizado.</p>
+
+        <!-- COUNTDOWN -->
+        <div class="countdown" id="countdown">
+            <span class="countdown__label">BONUS EXPIRA EM:</span>
+            <div class="countdown__timer">
+                <div class="countdown__block">
+                    <span class="countdown__number" id="cdHours">00</span>
+                    <span class="countdown__unit">HORAS</span>
+                </div>
+                <span class="countdown__sep">:</span>
+                <div class="countdown__block">
+                    <span class="countdown__number" id="cdMinutes">00</span>
+                    <span class="countdown__unit">MIN</span>
+                </div>
+                <span class="countdown__sep">:</span>
+                <div class="countdown__block">
+                    <span class="countdown__number" id="cdSeconds">00</span>
+                    <span class="countdown__unit">SEG</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-actions">
+            <a href="#tradicional" class="btn btn--gold btn--lg btn--ripple">
+                <span>Ver Plataformas</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+            </a>
+            <a href="https://wa.me/5511920294620" target="_blank" class="btn btn--green btn--lg btn--ripple">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                <span>Fale Conosco</span>
+            </a>
+        </div>
+
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <span class="hero-stat__number gold" data-count="3">0</span>
+                <span class="hero-stat__text">Plataformas</span>
+            </div>
+            <div class="hero-stat">
+                <span class="hero-stat__number gold">R$ 5</span>
+                <span class="hero-stat__text">Deposito Min.</span>
+            </div>
+            <div class="hero-stat">
+                <span class="hero-stat__number gold" data-count="40" data-suffix="%">0%</span>
+                <span class="hero-stat__text">Bonus Cadastro</span>
+            </div>
+            <div class="hero-stat">
+                <span class="hero-stat__number green">24h</span>
+                <span class="hero-stat__text">Suporte</span>
+            </div>
+        </div>
+
+        <!-- TRUST BADGES -->
+        <div class="trust-badges">
+            <div class="trust-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>Site Seguro</span>
+            </div>
+            <div class="trust-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <span>Pagamento Garantido</span>
+            </div>
+            <div class="trust-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Saque Imediato</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- ==========================================
+     COMPARATIVO DAS PLATAFORMAS
+     ========================================== -->
+<section class="compare-section" id="comparar">
+    <div class="container">
+        <h2 class="section-heading">
+            <span class="section-heading__chip">COMPARATIVO</span>
+            Compare as <span class="gold">Plataformas</span>
+        </h2>
+        <p class="section-subheading">Escolha a melhor opcao para o seu perfil</p>
+
+        <div class="compare-table-wrap">
+            <table class="compare-table">
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>
+                            <span class="compare-table__name">Tradicional</span>
+                            <span class="compare-table__badge">Popular</span>
+                        </th>
+                        <th>
+                            <span class="compare-table__name">Cotacao Top</span>
+                            <span class="compare-table__badge compare-table__badge--best">Mais Bonus</span>
+                        </th>
+                        <th>
+                            <span class="compare-table__name">Top Plus</span>
+                            <span class="compare-table__badge compare-table__badge--premium">Melhor Cotacao</span>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bonus Cadastro</td>
+                        <td><strong class="gold">40%</strong></td>
+                        <td><strong class="gold">20%</strong></td>
+                        <td><strong class="gold">20%</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Milhar</td>
+                        <td>R$ 5.000</td>
+                        <td>R$ 8.000</td>
+                        <td>R$ 9.000</td>
+                    </tr>
+                    <tr>
+                        <td>Centena</td>
+                        <td>R$ 600</td>
+                        <td>R$ 800</td>
+                        <td>R$ 900</td>
+                    </tr>
+                    <tr>
+                        <td>Dezena</td>
+                        <td>R$ 60</td>
+                        <td>R$ 80</td>
+                        <td>R$ 90</td>
+                    </tr>
+                    <tr>
+                        <td>Grupo</td>
+                        <td>R$ 16</td>
+                        <td>R$ 20</td>
+                        <td>R$ 22</td>
+                    </tr>
+                    <tr>
+                        <td>Bonus Federal</td>
+                        <td><strong class="gold">40%</strong></td>
+                        <td><strong class="gold">15%</strong></td>
+                        <td>—</td>
+                    </tr>
+                    <tr>
+                        <td>Bonus Diario</td>
+                        <td>—</td>
+                        <td><strong class="gold">10%</strong></td>
+                        <td>—</td>
+                    </tr>
+                    <tr>
+                        <td>Plataformas</td>
+                        <td>FlexLoto</td>
+                        <td>FlexLoto + Barao</td>
+                        <td>FlexLoto + Barao</td>
+                    </tr>
+                    <tr class="compare-table__cta-row">
+                        <td></td>
+                        <td><a href="#tradicional" class="compare-table__btn">Ver Detalhes</a></td>
+                        <td><a href="#top" class="compare-table__btn">Ver Detalhes</a></td>
+                        <td><a href="#top-plus" class="compare-table__btn">Ver Detalhes</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     SECAO 1 — TRADICIONAL
+     ========================================== -->
+<section id="tradicional" class="platform-section">
+    <div class="container">
+        <div class="platform-header">
+            <div class="platform-chip">
+                <span class="platform-chip__dot platform-chip__dot--gold"></span>
+                FLEXLOTO
+            </div>
+            <h2 class="platform-title">JOGUE NA <span class="gold">TRADICIONAL</span></h2>
+            <p class="platform-desc">Melhor custo beneficio com bonus de ate 40% e cotacao acessivel</p>
+        </div>
+
+        <div class="bonus-cards">
+            <div class="bonus-card reveal-item">
+                <div class="bonus-card__glow"></div>
+                <div class="bonus-card__ribbon">MAIS POPULAR</div>
+                <span class="bonus-card__tag">BONUS DE CADASTRO</span>
+                <div class="bonus-card__value">
+                    <span class="bonus-card__percent" data-count="40">0<span class="bonus-card__symbol">%</span></span>
+                </div>
+                <span class="bonus-card__label">DE BONUS</span>
+                <p class="bonus-card__desc">No <strong>primeiro deposito</strong> — sem limite!</p>
+            </div>
+            <div class="bonus-card reveal-item">
+                <div class="bonus-card__glow"></div>
+                <span class="bonus-card__tag">COMISSAO DIARIA</span>
+                <div class="bonus-card__value">
+                    <span class="bonus-card__percent" data-count="20">0<span class="bonus-card__symbol">%</span></span>
+                </div>
+                <span class="bonus-card__label">DE COMISSAO</span>
+                <p class="bonus-card__desc">Em <strong>todos os seus jogos</strong>, todos os dias</p>
+            </div>
+            <div class="bonus-card bonus-card--span reveal-item">
+                <div class="bonus-card__glow"></div>
+                <span class="bonus-card__tag">BONUS FEDERAL</span>
+                <div class="bonus-card__value">
+                    <span class="bonus-card__percent" data-count="40">0<span class="bonus-card__symbol">%</span></span>
+                </div>
+                <span class="bonus-card__label">DE BONUS</span>
+                <p class="bonus-card__desc">Em dias de Federal — no primeiro deposito, <strong>sem limite!</strong></p>
+            </div>
+        </div>
+
+        <div class="info-bar reveal-item">
+            <div class="info-bar__item">
+                <span class="info-bar__label">BONUS EXPIRA</span>
+                <span class="info-bar__value">00:00h</span>
+            </div>
+            <div class="info-bar__divider"></div>
+            <div class="info-bar__item">
+                <span class="info-bar__label">DEPOSITO MIN.</span>
+                <span class="info-bar__value">R$ 5,00</span>
+            </div>
+            <div class="info-bar__divider"></div>
+            <div class="info-bar__item">
+                <span class="info-bar__label">SAQUE MIN.</span>
+                <span class="info-bar__value">R$ 10,00</span>
+            </div>
+        </div>
+
+        <div class="cotacao-section">
+            <h3 class="cotacao-heading">
+                <span class="cotacao-heading__icon">$</span>
+                COTACAO
+            </h3>
+            <div class="cotacao-grid">
+                <div class="cotacao-card reveal-item">
+                    <span class="cotacao-card__badge">M</span>
+                    <div class="cotacao-card__info">
+                        <span class="cotacao-card__label">MILHAR</span>
+                        <span class="cotacao-card__value">R$ 5.000</span>
+                    </div>
+                </div>
+                <div class="cotacao-card reveal-item">
+                    <span class="cotacao-card__badge">C</span>
+                    <div class="cotacao-card__info">
+                        <span class="cotacao-card__label">CENTENA</span>
+                        <span class="cotacao-card__value">R$ 600</span>
+                    </div>
+                </div>
+                <div class="cotacao-card reveal-item">
+                    <span class="cotacao-card__badge">D</span>
+                    <div class="cotacao-card__info">
+                        <span class="cotacao-card__label">DEZENA</span>
+                        <span class="cotacao-card__value">R$ 60</span>
+                    </div>
+                </div>
+                <div class="cotacao-card reveal-item">
+                    <span class="cotacao-card__badge">G</span>
+                    <div class="cotacao-card__info">
+                        <span class="cotacao-card__label">GRUPO</span>
+                        <span class="cotacao-card__value">R$ 16</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SOMENTE FLEXLOTO -->
+        <div class="cta-single">
+            <a href="https://jogueonline1.top/auto-cadastro?ref1=NjM4&ref2=MjUwMDU=" target="_blank" class="cta-btn cta-btn--gold btn--ripple">
+                <span class="cta-btn__platform">FlexLoto</span>
+                <span class="cta-btn__title">COMECE COM R$ 5</span>
+                <span class="cta-btn__sub">+ 40% de bonus no primeiro deposito</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     SECAO 2 — TOP (Cotacao 8000 + Bonus)
+     ========================================== -->
+<section id="top" class="platform-section platform-section--alt">
+    <div class="container">
+        <div class="platform-header">
+            <div class="platform-chip platform-chip--green">
+                <span class="platform-chip__dot platform-chip__dot--green"></span>
+                COTACAO TOP
+            </div>
+            <h2 class="platform-title">JOGUE NA <span class="gold">COTACAO TOP</span></h2>
+            <p class="platform-desc">A melhor cotacao para voce lucrar mais com bonus em todos os depositos</p>
+        </div>
+
+        <div class="bonus-rows">
+            <div class="bonus-row reveal-item">
+                <div class="bonus-row__left">
+                    <span class="bonus-row__percent" data-count="20">0<span>%</span></span>
+                </div>
+                <div class="bonus-row__right">
+                    <span class="bonus-row__tag">BONUS DE CADASTRO</span>
+                    <p>No <strong>primeiro deposito</strong> da conta — <strong>sem limite!</strong></p>
+                </div>
+            </div>
+            <div class="bonus-row reveal-item">
+                <div class="bonus-row__left">
+                    <span class="bonus-row__percent" data-count="10">0<span>%</span></span>
+                </div>
+                <div class="bonus-row__right">
+                    <span class="bonus-row__tag">BONUS DIARIO</span>
+                    <p>Em <strong>todos os depositos do dia</strong> — <strong>sem limite!</strong></p>
+                </div>
+            </div>
+            <div class="bonus-row reveal-item">
+                <div class="bonus-row__left">
+                    <span class="bonus-row__percent" data-count="15">0<span>%</span></span>
+                </div>
+                <div class="bonus-row__right">
+                    <span class="bonus-row__tag">BONUS FEDERAL</span>
+                    <p>Em dias de Federal, em <strong>todos os depositos</strong> — <strong>sem limite!</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="cotacao-section">
+            <h3 class="cotacao-heading">
+                <span class="cotacao-heading__icon">$</span>
+                COTACAO
+            </h3>
+            <div class="cotacao-grid">
+                <div class="cotacao-card reveal-item">
+                    <span class="cotacao-card__badge">M</span>
+                    <div class="cotacao-card__info">
+                        <span class="cotacao-card__label">MILHAR</span>
+                        <span class="cotacao-card__value">R$ 8.000</span>
+                    </div>
+                </div>
+                <div class="cotacao-card reveal-item">
+                    <span class="cotacao-card__badge">C</span>
+                    <div class="cotacao-card__info">
+                        <span class="cotacao-card__label">CENTENA</span>
+                        <span class="cotacao-card__value">R$ 800</span>
+                    </div>
+                </div>
+                <div class="cotacao-card reveal-item">
+                    <span class="cotacao-card__badge">D</span>
+                    <div class="cotacao-card__info">
+                        <span class="cotacao-card__label">DEZENA</span>
+                        <span class="cotacao-card__value">R$ 80</span>
+                    </div>
+                </div>
+                <div class="cotacao-card reveal-item">
+                    <span class="cotacao-card__badge">G</span>
+                    <div class="cotacao-card__info">
+                        <span class="cotacao-card__label">GRUPO</span>
+                        <span class="cotacao-card__value">R$ 20</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature reveal-item">
+                <div class="feature__icon">&#127922;</div>
+                <p>Todas as loterias &amp; modalidades</p>
+            </div>
+            <div class="feature reveal-item">
+                <div class="feature__icon">&#128172;</div>
+                <p>Atendimento humanizado</p>
+            </div>
+            <div class="feature reveal-item">
+                <div class="feature__icon">&#9889;</div>
+                <p>Saque imediato, premio na hora</p>
+            </div>
+        </div>
+
+        <div class="cta-duo">
+            <a href="https://jogueonline3.top/auto-cadastro?ref1=Njc4&ref2=MjUwMDQ=" target="_blank" class="cta-btn cta-btn--gold btn--ripple">
+                <span class="cta-btn__platform">FlexLoto</span>
+                <span class="cta-btn__title">CADASTRE-SE AGORA</span>
+                <span class="cta-btn__sub">+ 20% de bonus no primeiro deposito</span>
+            </a>
+            <a href="https://app.jogueonline.app?p=TV7VGZcM" target="_blank" class="cta-btn cta-btn--dark btn--ripple">
+                <span class="cta-btn__platform">Plataforma Barao</span>
+                <span class="cta-btn__title">CADASTRE-SE AGORA</span>
+                <span class="cta-btn__sub">Cotacao Top — Barao</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     SECAO 3 — TOP PLUS (Cotacao 9000 + Cadastro)
+     ========================================== -->
+<section id="top-plus" class="platform-section">
+    <div class="container">
+        <div class="platform-header">
+            <div class="platform-chip platform-chip--premium">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--gold)"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                MELHOR COTACAO
+            </div>
+            <h2 class="platform-title">JOGUE NA <span class="gold">TOP PLUS</span></h2>
+            <p class="platform-desc">Aproveite a melhor cotacao do mercado!</p>
+        </div>
+
+        <div class="bonus-cards bonus-cards--single">
+            <div class="bonus-card bonus-card--featured reveal-item">
+                <div class="bonus-card__glow"></div>
+                <span class="bonus-card__tag">CADASTRE-SE E GANHE</span>
+                <div class="bonus-card__value">
+                    <span class="bonus-card__percent" data-count="20">0<span class="bonus-card__symbol">%</span></span>
+                </div>
+                <span class="bonus-card__label">DE BONUS</span>
+                <p class="bonus-card__desc">No <strong>primeiro deposito</strong> da conta — <strong>sem limite!</strong></p>
+            </div>
+        </div>
+
+        <div class="cotacao-section">
+            <h3 class="cotacao-heading">
+                <span class="cotacao-heading__icon">$</span>
+                COTACAO
+            </h3>
+            <div class="cotacao-grid">
+                <div class="cotacao-card reveal-item">
+                    <span class="cotacao-card__badge">M</span>
+                    <div class="cotacao-card__info">
+                        <span class="cotacao-card__label">MILHAR</span>
+                        <span class="cotacao-card__value">R$ 9.000</span>
+                    </div>
+                </div>
+                <div class="cotacao-card reveal-item">
+                    <span class="cotacao-card__badge">C</span>
+                    <div class="cotacao-card__info">
+                        <span class="cotacao-card__label">CENTENA</span>
+                        <span class="cotacao-card__value">R$ 900</span>
+                    </div>
+                </div>
+                <div class="cotacao-card reveal-item">
+                    <span class="cotacao-card__badge">D</span>
+                    <div class="cotacao-card__info">
+                        <span class="cotacao-card__label">DEZENA</span>
+                        <span class="cotacao-card__value">R$ 90</span>
+                    </div>
+                </div>
+                <div class="cotacao-card reveal-item">
+                    <span class="cotacao-card__badge">G</span>
+                    <div class="cotacao-card__info">
+                        <span class="cotacao-card__label">GRUPO</span>
+                        <span class="cotacao-card__value">R$ 22</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="loterias-notice reveal-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            <p>Loterias disponiveis: <strong>PT Rio, Look, Federal, Nacional, Sao Paulo e Bahia</strong></p>
+        </div>
+
+        <div class="features">
+            <div class="feature reveal-item">
+                <div class="feature__icon">&#127922;</div>
+                <p>Principais loterias do mercado</p>
+            </div>
+            <div class="feature reveal-item">
+                <div class="feature__icon">&#128172;</div>
+                <p>Atendimento humanizado</p>
+            </div>
+            <div class="feature reveal-item">
+                <div class="feature__icon">&#9889;</div>
+                <p>Saque imediato, premio na hora</p>
+            </div>
+        </div>
+
+        <div class="cta-duo">
+            <a href="https://jogueonline4.top/auto-cadastro?ref1=NzE4&ref2=MjUwMDU=" target="_blank" class="cta-btn cta-btn--gold btn--ripple">
+                <span class="cta-btn__platform">FlexLoto</span>
+                <span class="cta-btn__title">CADASTRE-SE AGORA</span>
+                <span class="cta-btn__sub">Cotacao Top Plus — FlexLoto</span>
+            </a>
+            <a href="https://app.jogueonline01.app?p=LKttGxSD" target="_blank" class="cta-btn cta-btn--dark btn--ripple">
+                <span class="cta-btn__platform">Plataforma Barao</span>
+                <span class="cta-btn__title">CADASTRE-SE AGORA</span>
+                <span class="cta-btn__sub">Cotacao Top Plus — Barao</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     COMO FUNCIONA
+     ========================================== -->
+<section id="como-funciona" class="steps-section">
+    <div class="container">
+        <h2 class="section-heading">
+            <span class="section-heading__chip">SIMPLES E RAPIDO</span>
+            Como <span class="gold">Funciona</span>
+        </h2>
+        <p class="section-subheading">Comece a jogar em apenas 3 passos</p>
+
+        <div class="steps">
+            <div class="step reveal-item">
+                <div class="step__number">1</div>
+                <div class="step__connector"></div>
+                <div class="step__content">
+                    <div class="step__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+                    </div>
+                    <h3>Cadastre-se</h3>
+                    <p>Escolha sua plataforma e crie sua conta em menos de 1 minuto. Sem burocracia.</p>
+                </div>
+            </div>
+            <div class="step reveal-item">
+                <div class="step__number">2</div>
+                <div class="step__connector"></div>
+                <div class="step__content">
+                    <div class="step__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                    </div>
+                    <h3>Faca seu Deposito</h3>
+                    <p>Deposito minimo de R$ 5,00 via PIX. Seu bonus e creditado na hora automaticamente.</p>
+                </div>
+            </div>
+            <div class="step reveal-item">
+                <div class="step__number">3</div>
+                <div class="step__content">
+                    <div class="step__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                    </div>
+                    <h3>Comece a Lucrar</h3>
+                    <p>Jogue nas melhores loterias e receba seus premios diretamente no PIX. Saque imediato!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     FAQ
+     ========================================== -->
+<section id="faq" class="faq-section">
+    <div class="container">
+        <h2 class="section-heading">
+            <span class="section-heading__chip">DUVIDAS</span>
+            Perguntas <span class="gold">Frequentes</span>
+        </h2>
+
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-item__question" onclick="toggleFaq(this)">
+                    <span>Qual o deposito minimo?</span>
+                    <svg class="faq-item__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="faq-item__answer">
+                    <p>O deposito minimo e de apenas <strong>R$ 5,00</strong> em todas as plataformas. Voce pode depositar via PIX de forma rapida e segura.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-item__question" onclick="toggleFaq(this)">
+                    <span>Como funciona o bonus de cadastro?</span>
+                    <svg class="faq-item__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="faq-item__answer">
+                    <p>Ao fazer seu primeiro deposito, voce recebe automaticamente o bonus em creditos. Na Tradicional, o bonus e de <strong>40%</strong> sem limite de valor. Quanto mais depositar, mais bonus recebe!</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-item__question" onclick="toggleFaq(this)">
+                    <span>Qual a diferenca entre as plataformas?</span>
+                    <svg class="faq-item__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="faq-item__answer">
+                    <p>A <strong>Tradicional</strong> oferece o maior bonus de cadastro (40%). A <strong>Cotacao Top</strong> combina boa cotacao (Milhar R$ 8.000) com bonus diario de 10% e federal de 15%. A <strong>Top Plus</strong> tem a melhor cotacao do mercado (Milhar R$ 9.000). Use a tabela comparativa acima para ver todos os detalhes!</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-item__question" onclick="toggleFaq(this)">
+                    <span>Como faco para sacar meus premios?</span>
+                    <svg class="faq-item__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="faq-item__answer">
+                    <p>Os saques sao feitos via PIX e caem na hora. O saque minimo e de <strong>R$ 10,00</strong>. Basta solicitar na plataforma e o valor sera creditado instantaneamente na sua conta.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-item__question" onclick="toggleFaq(this)">
+                    <span>Quais loterias estao disponiveis?</span>
+                    <svg class="faq-item__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="faq-item__answer">
+                    <p>Na Tradicional e Cotacao Top voce tem acesso a <strong>todas as loterias e modalidades</strong>. Na Top Plus, as loterias disponiveis sao: <strong>PT Rio, Look, Federal, Nacional, Sao Paulo e Bahia</strong>.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-item__question" onclick="toggleFaq(this)">
+                    <span>O bonus Federal funciona como?</span>
+                    <svg class="faq-item__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="faq-item__answer">
+                    <p>Em dias de resultado da Loteria Federal, voce ganha bonus extra nos depositos. Na Tradicional e de <strong>40%</strong> no primeiro deposito e na Cotacao Top e de <strong>15%</strong> em todos os depositos do dia.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== CONTATO / FOOTER ========== -->
+<section id="contato" class="contact-section">
+    <div class="container">
+        <h2 class="contact-title">Fale Conosco</h2>
+        <p class="contact-desc">Tire suas duvidas ou faca seu cadastro pelo WhatsApp</p>
+        <a href="https://wa.me/5511920294620" target="_blank" class="contact-whatsapp btn--ripple">
+            <div class="contact-whatsapp__icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </div>
+            <div class="contact-whatsapp__info">
+                <span class="contact-whatsapp__label">WhatsApp</span>
+                <span class="contact-whatsapp__number">(11) 92029-4620</span>
+            </div>
+        </a>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <span class="footer-brand">JOGUE ONLINE — INVISTA ONLINE &reg;</span>
+        <span class="footer-copy">Todos os direitos reservados</span>
+    </div>
+</footer>
+
+<!-- WHATSAPP FAB -->
+<a href="https://wa.me/5511920294620" target="_blank" class="whatsapp-fab" title="Fale no WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-cta" id="stickyCta">
+    <a href="https://wa.me/5511920294620" target="_blank" class="sticky-cta__btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        FALE NO WHATSAPP
+    </a>
+    <a href="#tradicional" class="sticky-cta__btn sticky-cta__btn--gold">CADASTRE-SE</a>
+</div>
+
+<script>
+// ===== MOBILE MENU =====
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+menuBtn.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    menuBtn.classList.toggle('active');
+});
+navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuBtn.classList.remove('active');
+    });
+});
+
+// ===== NAVBAR SCROLL =====
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// ===== COUNTDOWN TIMER =====
+function startCountdown() {
+    const now = new Date();
+    const tomorrow = new Date(now);
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    tomorrow.setHours(0, 0, 0, 0);
+
+    function update() {
+        const diff = tomorrow - new Date();
+        if (diff <= 0) { startCountdown(); return; }
+        const h = Math.floor(diff / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        const s = Math.floor((diff % 60000) / 1000);
+        document.getElementById('cdHours').textContent = String(h).padStart(2, '0');
+        document.getElementById('cdMinutes').textContent = String(m).padStart(2, '0');
+        document.getElementById('cdSeconds').textContent = String(s).padStart(2, '0');
+    }
+    update();
+    setInterval(update, 1000);
+}
+startCountdown();
+
+// ===== SCROLL REVEAL =====
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+            setTimeout(() => entry.target.classList.add('revealed'), i * 60);
+            revealObserver.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+
+document.querySelectorAll('.reveal-item').forEach(el => revealObserver.observe(el));
+
+// ===== ANIMATED COUNTERS =====
+function animateCounter(el) {
+    const target = parseInt(el.dataset.count);
+    if (!target) return;
+    const suffix = el.dataset.suffix || '';
+    const duration = 1500;
+    const start = performance.now();
+
+    function step(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = Math.round(eased * target);
+        const symbolEl = el.querySelector('.bonus-card__symbol') || el.querySelector('span');
+        if (symbolEl) {
+            el.childNodes[0].textContent = current;
+        } else {
+            el.textContent = current + suffix;
+        }
+        if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+}
+
+const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            counterObserver.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.5 });
+
+document.querySelectorAll('[data-count]').forEach(el => counterObserver.observe(el));
+
+// ===== SOCIAL PROOF NOTIFICATIONS =====
+const proofNames = [
+    'Carlos M.', 'Ana P.', 'Marcos S.', 'Juliana R.', 'Pedro H.',
+    'Lucas F.', 'Maria C.', 'Rafael A.', 'Fernanda L.', 'Bruno G.',
+    'Thiago N.', 'Amanda B.', 'Diego V.', 'Camila T.', 'Gustavo O.'
+];
+const proofTimes = ['agora mesmo', 'ha 1 minuto', 'ha 2 minutos', 'ha 3 minutos', 'ha 5 minutos'];
+
+function showSocialProof() {
+    const proof = document.getElementById('socialProof');
+    document.getElementById('proofName').textContent = proofNames[Math.floor(Math.random() * proofNames.length)];
+    document.getElementById('proofTime').textContent = proofTimes[Math.floor(Math.random() * proofTimes.length)];
+    proof.classList.add('visible');
+    setTimeout(() => proof.classList.remove('visible'), 4000);
+}
+
+setTimeout(showSocialProof, 3000);
+setInterval(showSocialProof, 12000);
+
+// ===== FAQ ACCORDION =====
+function toggleFaq(btn) {
+    const item = btn.parentElement;
+    const wasActive = item.classList.contains('active');
+    document.querySelectorAll('.faq-item.active').forEach(i => i.classList.remove('active'));
+    if (!wasActive) item.classList.add('active');
+}
+
+// ===== RIPPLE EFFECT =====
+document.querySelectorAll('.btn--ripple').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+        const ripple = document.createElement('span');
+        ripple.classList.add('ripple');
+        const rect = this.getBoundingClientRect();
+        ripple.style.left = (e.clientX - rect.left) + 'px';
+        ripple.style.top = (e.clientY - rect.top) + 'px';
+        this.appendChild(ripple);
+        setTimeout(() => ripple.remove(), 600);
+    });
+});
+
+// ===== PARTICLES =====
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+let particles = [];
+
+function resizeCanvas() {
+    const hero = document.getElementById('hero');
+    canvas.width = hero.offsetWidth;
+    canvas.height = hero.offsetHeight;
+}
+
+function createParticles() {
+    particles = [];
+    const count = Math.min(60, Math.floor(canvas.width / 20));
+    for (let i = 0; i < count; i++) {
+        particles.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            vx: (Math.random() - 0.5) * 0.3,
+            vy: (Math.random() - 0.5) * 0.3,
+            r: Math.random() * 1.5 + 0.5,
+            o: Math.random() * 0.3 + 0.1
+        });
+    }
+}
+
+function drawParticles() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        if (p.x < 0) p.x = canvas.width;
+        if (p.x > canvas.width) p.x = 0;
+        if (p.y < 0) p.y = canvas.height;
+        if (p.y > canvas.height) p.y = 0;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(232, 195, 74, ${p.o})`;
+        ctx.fill();
+    });
+
+    // Connect nearby particles
+    for (let i = 0; i < particles.length; i++) {
+        for (let j = i + 1; j < particles.length; j++) {
+            const dx = particles[i].x - particles[j].x;
+            const dy = particles[i].y - particles[j].y;
+            const dist = Math.sqrt(dx * dx + dy * dy);
+            if (dist < 120) {
+                ctx.beginPath();
+                ctx.moveTo(particles[i].x, particles[i].y);
+                ctx.lineTo(particles[j].x, particles[j].y);
+                ctx.strokeStyle = `rgba(232, 195, 74, ${0.06 * (1 - dist / 120)})`;
+                ctx.lineWidth = 0.5;
+                ctx.stroke();
+            }
+        }
+    }
+    requestAnimationFrame(drawParticles);
+}
+
+resizeCanvas();
+createParticles();
+drawParticles();
+window.addEventListener('resize', () => { resizeCanvas(); createParticles(); });
+
+// ===== STICKY MOBILE CTA =====
+const stickyCta = document.getElementById('stickyCta');
+window.addEventListener('scroll', () => {
+    stickyCta.classList.toggle('visible', window.scrollY > 500);
+});
+
+// ===== SMOOTH SCROLL ACTIVE NAV =====
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+        const top = section.offsetTop - 120;
+        if (window.scrollY >= top) current = section.getAttribute('id');
+    });
+    navLinks.querySelectorAll('a').forEach(a => {
+        a.classList.remove('active');
+        if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+    });
+});
+</script>
+
+</body>
+</html>
